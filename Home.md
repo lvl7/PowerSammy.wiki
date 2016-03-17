@@ -1,0 +1,1 @@
+Opis projektu zespołowego [ tutaj link do Overleaf z wyłączonym prawem edycji przez wszystkich posiadających link ]
