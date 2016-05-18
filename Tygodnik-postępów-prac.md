@@ -1,33 +1,33 @@
 # Postępy Prac
 
-## 16.03.16r
+## 16.03.2016
 
-Zapoznanie się z platformą mobilną Powerbot. Sprecyzowanie tematu projektu, odział pracy oraz ustalenia kamieni milowych. W ramach projektu zdecydowaliśmy się na używanie narzędzi takich jak:
-* github
-* overleaf
-* slack
+Pierwsze spotkanie zaowocowało w ustalenie ogólnego szkicu tematu naszej pracy - umieszczenie głowy robota społecznego **Samuel** na platformie mobilnej **PowerBot**. Ustaliliśmy jak powinien wyglądać nasz postęp prac poprzez stworzenie **wykresu Gantta**. Zdecydowaliśmy również, iż użyjemy narzędzi:
+* **github** jako repozytorium oraz stronę zewnętrzną projektu
+* **overleaf** jako portal umożliwiający tworzenie dokumentacji w **LaTeX**
+* **slack** jako wewnętrzny kanał komunikacji
 
-## 23.03.16r
-Brak zajęć w laboratorium 06 ze względu na zamianę dnia (czwartek TP)
+## 30.03.2016
+Rozkręciliśmy głowę robota społecznego **Samuel** w celu zapoznania się z peryferiami oraz budową wewnętrzną.   
+Na potrzeby sterowania serwomechanizmami wymontowaliśmy serwo **DYNAMIXEL** wraz z przejściówką na **RS-485**. Serwo zostało podłączone pod nod'a **ROS**'a w celu obserwacji charakterystyk oraz możliwych wychyleń.
 
+## 13.04.2016
+Podłączyliśmy **kamery** z głowy robota społecznego **Samuel** do komputera stacjonarnego. Jedna z kamer ( prawe oko ) działała poprawnie. W ramach testu przesyłaliśmy obraz na platformę **PowerBot** jak i bezpośrednio przez połączenie USB to komputera przenośnego. 
 
-## 30.03.16r
-Rozkręcenie głowy robota społecznego Samuel. Zapoznanie z budową wewnętrzną oraz peryferiami. Na potrzeby sterowania serwomechanizmami wymontowaliśmy serwo DYNAMIXEL wraz z przejściówką na RS-485. Serwo zostało podłączone pod nod'a ROS'a w celu obserwacji charakterystyk oraz możliwych wychyleń.
+## 20.04.2016
+Na zajęciach dyskutowaliśmy na temat sterowania robotem za pomocą systemu wizyjnego. Doszliśmy do wniosku, że **kamera** z głowy **Samuel** wykrywać będzie kody **QR**, a te z kolei będą dekodowane na polecenia, które będą wykonywane przez platformę mobilną **PowerBot**. Ustaliliśmy również budowę polecenia:
 
-## 6.04.16r
-Brak zajęc laboratoryjnych ze względu na wykład naukowy pt "Control issues in embedded systems" Prof. Pedro Albertos'a
+*M_[D(distance_in_centimeters)_][A(angular_in_radian)_][D(distance_in_centimeters)_][A(angular_in_radian) _]E*
 
-## 13.04.16r
-Podłączenie kamery z głowy robota społecznego Samuel do komputera stacjonarnego. Jedna z kamer ( prawe oko) działa poprawnie i możliwe jest przesyłanie danych za pomocą komputera stacjonarnego umieszczonego w Powerbocie jak i bezpośrednio przez połączenie USB to komputera przenośnego. 
+## 27.04.2016
+Zajęliśmy się obsługa **Node**'a odpowiadającego za pobieranie danych z serw **DYNAMIXEL** w celu sterowania głową robota społecznego **Samuel**. Wykonanie odpowiedniej przejściówki pozwalającej zasilać wcześniej wymieniony serwomechanizm.
 
-## 20.04.16r
-Na zajęciach dyskutowaliśmy na temat sterowania robotem za pomocą systemu wizyjnego. Doszliśmy do wniosku, że platforma mobilna Powerbot będzie wykonywała polecenia zawarte w QR- code. Na podstawie odczytanych znaków będzie wykonywała odpowiednie skręty i zmiany w trajektorii ruchu.
+## 04.05.2016
+**Wykres Gantta** obejmował połączenie platformy mobilnej **PowerBot** wraz z robotem społecznym **Samuel** lecz ze względu na brak przetwornicy skupiliśmy się na dalszej pracy z obsługą **kamery** znajdującej się w prawym oku robota. Używając programu **mplayer** oraz **idea_stream_openCv** przesyłaliśmy strumień obrazów na komputer stacjonarny. Niestety pomysł ten okazał się chybiony ponieważ występowały zbyt duże opóźnienia by możliwe było zdalne sterowanie robotem. 
 
-## 27.04.16r
-Obsługa Node'a odpowiadającego za pobieranie danych z serw DYNAMIXEL w celu sterowania głową robota społecznego Samuel. Wykonanie odpowiedniej przejściówki pozwalającej zasilać wcześniej wymieniony serwomechanizm.
+## 11.05.2016
+Pracowaliśmy nad detekcją kodów **QR**. Ich rozpoznanie oraz dekodowanie przebiegło pomyślnie. Ponadto wykrywaliśmy orientację kodu w przestrzeni wraz z obrotami co umożliwi nam nawigowanie robota **PowerBot** w taki sposób by ten ustawiał się prostopadle do płaszczyzny, na której znajduje się kod **QR**
 
-## 04.05
-Wykres Gantta obejmował połączenie platformy mobilnej Powerbot wraz z robotem społecznym Samuel lecz ze względu na brak przetwornicy skupiliśmy się na uruchomieniu kamery znajdującej się w prawym oku robota. Używając programu mplayer oraz idea_stream_openCv wyświetlamy obraz z kamery na terminalu w postaci obrazu (lub mapy bitowej).
+## 18.05.2016
+Zamontowaliśmy przetwornice **step-down** w celu zasilania głowy robota **Samuel** z akumulatorów platformy **PowerBot**. Napisaliśmy skrypt do ustawiania serw **DYNAMIXEL** sterujących głową robota **Samuel** do ustawiania ich w pozycji domyślnej. 
 
-## 11.05.16r
-Praca nad detekcją QR- code oraz ich rozpoznawania przy użyciu kamery podłączonej do platformy mobilnej Powerbot. Pisanie skryptu w języku Python w celu zadawania zmian w poruszaniu się.
