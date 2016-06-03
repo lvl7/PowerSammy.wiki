@@ -31,3 +31,16 @@ Pracowaliśmy nad detekcją kodów **QR**. Ich rozpoznanie oraz dekodowanie prze
 ## 18.05.2016
 Zamontowaliśmy przetwornice **step-down** w celu zasilania głowy robota **Samuel** z akumulatorów platformy **PowerBot**. Napisaliśmy skrypt do ustawiania serw **DYNAMIXEL** sterujących głową robota **Samuel** do ustawiania ich w pozycji domyślnej. 
 
+
+## 25.05.2016
+
+Rozmontowaliśmy głowę robota społecznego **Samuel** w celu identyfikacji pozostałych serw potrzebnych do ruchu głowy.
+Testy czytania kodów **QR** zmusiły nas do zmiany planowanego sterowania robotem mobilnym ze względu na wahające się odczyty kąta pod jakim jest skierowana kamera.
+
+
+## 01.06.2016
+Uruchomiliśmy głowę **Samuela** wraz z sterowaniem serw odpowiadających za jej obrót oraz uruchomiliśmy skrypt inicjujący położenia początkowe. Wykonaliśmy testy poboru prądu przez serwa tak aby dobrać zakresy oraz elementy potrzebne do połączenia głowy wraz z platformą mobilną.
+
+
+## 03.06.2016
+Połączyliśmy platformę mobilną z głową robota społecznego **Samuel**. Głowa jest w pełni sprawna oraz zasilana z akumulatorów znajdujących się w **PowerBocie**. Dodatkowo napisaliśmy skrypt odczytujący instrukcję zawartą na kodach **QR** oraz wykonujący zadany obrót robotem **PowerBot**.
