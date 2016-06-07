@@ -5,3 +5,4 @@
 ![](https://raw.githubusercontent.com/lvl7/PowerSammy/master/photos/SummySmile.jpg)
 ![](https://raw.githubusercontent.com/lvl7/PowerSammy/master/photos/insideoutside.jpg)
 ![](https://raw.githubusercontent.com/lvl7/PowerSammy/master/photos/workInProgress.jpg)
+
